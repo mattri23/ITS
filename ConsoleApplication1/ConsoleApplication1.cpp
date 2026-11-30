@@ -101,6 +101,7 @@ int main()
 
     //numero is primo
 
+    /*
     int num;
     bool primo = true;
 
@@ -121,6 +122,43 @@ int main()
     primo 
         ? printf("il numero e' primo")
         : printf("il numero non e' primo");
+    */
+
+
+    /*
+    int num;
+    char go = 'y';
+    printf("insert the starting number\n");
+    scanf("%d", &num);
+    while (go == 'y') {
+        printf("%d\n", ++num);
+        printf("continue? y/n\n");
+        scanf(" %c", &go);
+    }
+
+    int num2, tempCont;
+    printf("inserisci il numero di partenza\n");
+    scanf("%d", &num2);
+    printf("inscerisci il numero di volte per cui vuoi che il programma conti\n");
+    scanf("%d", &tempCont);
+    for (int cont = 1; cont <= tempCont; cont++) {
+        printf("%d\n", ++num2);
+    }
+    */
+    
+    int num, times;
+    printf("inserisci il numero di partenza\n");
+    scanf("%d", &num);
+    printf("inserisci il numero di volte\n");
+    scanf("%d", &times);
+    for (int i = 0; i < times; i++) {
+        num = num - 2;
+        printf("%d\n", num);
+    }
+
+
 
 }
+
+
 
